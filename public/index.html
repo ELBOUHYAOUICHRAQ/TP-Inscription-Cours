@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Mes cours</title>
+<style>body{max-width:620px;margin:7vh auto;padding:18px;font:17px system-ui;background:#f2f6fa;color:#153250}section,form{background:white;padding:22px;border-radius:16px}button,input{padding:11px;margin:4px;border:1px solid #aec5d9;border-radius:8px}button{background:#145a69;color:white;cursor:pointer}button:disabled{opacity:.55}p{display:flex;align-items:center;justify-content:space-between}output{color:#ac3915}</style>
+<h1>Inscription aux cours</h1>
+<form><input type=email placeholder="E-mail" required><input type=password placeholder="Mot de passe" minlength=6 required><br><button>Connexion</button><button type=button id=newUser>Créer un compte</button></form>
+<section hidden><p><strong></strong><button id=logout>Déconnexion</button></p><h2>Cours disponibles</h2><div id=list></div><h2>Mes inscriptions</h2><div id=mine></div></section>
+<output></output>
+<script type=module src="app.js"></script></html>
